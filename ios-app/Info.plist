@@ -38,6 +38,8 @@
 	<string>AirCard-iOS advertises an on-device pairing service so this iPhone can pair with itself, and connects to the local lockdown daemon to run the exploit.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>AirCard-iOS needs photo access to apply custom card skins and passcode themes.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>AirCard17 can save selected community artwork to your Photos library.</string>
 	<!-- Background: audio keeps the app alive while the user approves the PIN -->
 	<key>UIBackgroundModes</key>
 	<array>

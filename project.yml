@@ -44,10 +44,13 @@ targets:
       - path: tests
     dependencies:
       - target: AirCard-iOS
+      - framework: AirliftFFI.xcframework
+        embed: false
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
         PRODUCT_BUNDLE_IDENTIFIER: com.siguyyy.aircard17.tests
+        OTHER_LDFLAGS: "-lc++"
 
 schemes:
   AirCard-iOS:
