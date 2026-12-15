@@ -29,7 +29,7 @@ targets:
         embed: false
     settings:
       base:
-        PRODUCT_NAME: "AirCard17"
+        PRODUCT_NAME: "AirCard-iOS"
         PRODUCT_MODULE_NAME: AirCard_iOS
         PRODUCT_BUNDLE_IDENTIFIER: com.siguyyy.aircard17
         INFOPLIST_FILE: ios-app/Info.plist
@@ -51,8 +51,6 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         PRODUCT_BUNDLE_IDENTIFIER: com.siguyyy.aircard17.tests
         OTHER_LDFLAGS: "-lc++"
-        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/AirCard17.app/AirCard17"
-        BUNDLE_LOADER: "$(TEST_HOST)"
 
 schemes:
   AirCard-iOS:
