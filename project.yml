@@ -1,4 +1,4 @@
-name: AirCard17
+name: AirCard-iOS
 options:
   bundleIdPrefix: com.siguyyy
   deploymentTarget:
